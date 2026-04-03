@@ -1,0 +1,28 @@
+node_modules/
+dist/
+
+# APK files (large binaries, install from device)
+apps/
+
+# Logs
+*.log
+logs/
+
+# Allure reports
+allure-results/
+allure-report/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude Code
+.claude/
+
+# WDIO
+.wdio-logs/
